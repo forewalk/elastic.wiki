@@ -1,3 +1,4 @@
+
 키바나에서 타일맵과 벡터를 가져오기 위해선 둘중 하나가 외부 엘라스틱 맵쪽에 오픈되어야 한다.
 
 tiles로 시작하는 주소는 Maps-Tile layer#EMS Basemaps를, vector로 시작되는 주소는 Maps-Vector layer#EMS Boundaries 처리하게 되는데,
@@ -31,3 +32,5 @@ map.includeElasticMapsService: false
 map.tilemap.url: "https://tiles.elastic.co/v2/default/{z}/{x}/{y}.png?elastic_tile_service_tos=agree&my_app_name=kibana" (예시)
 
 https://www.elastic.co/guide/en/kibana/7.8/settings.html#tilemap-url
+
+![MAP](https://github.com/forewalk/elastic/blob/main/556fa31576286a364534c8a9ee7faf44.png)
