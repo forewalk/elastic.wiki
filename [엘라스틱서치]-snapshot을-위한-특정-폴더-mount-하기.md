@@ -59,3 +59,14 @@ df -h
 [참고](https://unix.stackexchange.com/questions/373880/rpc-port-mapper-failure-unable-to-receive-errno-113-no-route-to-host)<br>
 [참고](https://m.blog.naver.com/PostView.nhn?blogId=hanajava&logNo=220422771247&proxyReferer=https%3A%2F%2Fwww.google.com%2F)<br>
 
+___
+clnt_create: RPC: Program not registered
+
+오류발생시, 서버에서 nfs가 실행되고 있는지 확인<br><br>
+[참고](https://epdl-studio.tistory.com/43)<br><br>
+```
+재시작시에도 적용할 수 있게 처리
+vi /etc/fstab
+[NFS서버IP주소]:/[공유디렉토리]    /[마운트디렉토리] nfs defaults    0 0  
+192.168.9.20  :/nfs              /nfs             nfs defaults    0 0
+```
