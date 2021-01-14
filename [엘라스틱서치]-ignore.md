@@ -1,6 +1,6 @@
 <!-- Heading -->
-# System
-#### java path
+# Elasticsearch
+#### setting
 ---
 <!-- Content -->
 keyword 필드의 default 값 중, ignore_above 셋팅이 있는데,<br>
