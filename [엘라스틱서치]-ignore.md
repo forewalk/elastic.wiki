@@ -33,3 +33,5 @@ GET test_jh/_search
 ```
 
 물론 여기서 "가가가가"가 아닌 "가가가"로 색인한다면 검색이 가능하다.
+
+[참조](https://www.elastic.co/guide/en/elasticsearch/reference/current/ignore-above.html)
