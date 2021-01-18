@@ -4,6 +4,13 @@
 ---
 <!-- Content -->
 
+analyzer 결과를 10000건 이상 가져오기 위해서, 수정이 필요하다<br>
+
+`index.analyze.max_token_count`<br>
+
+[참고](https://www.elastic.co/guide/en/elasticsearch/reference/master/indices-analyze.html)<br>
+
+
 ```
 PUT test_jh4
 {
