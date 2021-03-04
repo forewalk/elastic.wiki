@@ -1,5 +1,5 @@
 <!-- Heading -->
-# Elasticsearch
+# Kibana
 #### vega
 ---
 <!-- Content -->
